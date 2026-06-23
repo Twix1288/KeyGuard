@@ -6,14 +6,89 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		4B101A262FDC8C0500040DBA /* libEndpointSecurity.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = D2E14290B1A4E49C08A805A6 /* libEndpointSecurity.tbd */; };
+		4B88B8022FC75EDC00C8F15B /* KeyboardBIO.mlpackage in Sources */ = {isa = PBXBuildFile; fileRef = 4B88B8012FC75EDC00C8F15B /* KeyboardBIO.mlpackage */; };
+		4B88B8122FC7635E00C8F15B /* com.keyguard.agent in Copy Files (2 items) */ = {isa = PBXBuildFile; fileRef = 4B88B7F72FC75E4E00C8F15B /* com.keyguard.agent */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		FB064353B4A8B3A259E18DD5 /* libEndpointSecurity.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = D2E14290B1A4E49C08A805A6 /* libEndpointSecurity.tbd */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		4B88B7F52FC75E4E00C8F15B /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = /usr/share/man/man1/;
+			dstSubfolderSpec = 0;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+		4B88B8112FC7632500C8F15B /* Copy Files (2 items) */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = Contents/Library/LaunchAgents;
+			dstSubfolderSpec = 1;
+			files = (
+				4B88B8122FC7635E00C8F15B /* com.keyguard.agent in Copy Files (2 items) */,
+			);
+			name = "Copy Files (2 items)";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		756D46CDB9FB823F58983B14 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		4B88B7DD2FC75C9600C8F15B /* KeyGuard.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KeyGuard.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4B88B7F72FC75E4E00C8F15B /* com.keyguard.agent */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = com.keyguard.agent; sourceTree = BUILT_PRODUCTS_DIR; };
+		4B88B8012FC75EDC00C8F15B /* KeyboardBIO.mlpackage */ = {isa = PBXFileReference; lastKnownFileType = folder.mlpackage; path = KeyboardBIO.mlpackage; sourceTree = "<group>"; };
+		D2E14290B1A4E49C08A805A6 /* libEndpointSecurity.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libEndpointSecurity.tbd; path = usr/lib/libEndpointSecurity.tbd; sourceTree = SDKROOT; };
+		ED3F4FA292156E0B7DCD7E7B /* EndpointSecurity.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = EndpointSecurity.framework; path = System/Library/Frameworks/EndpointSecurity.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		4B88B80D2FC75FFA00C8F15B /* Exceptions for "KeyGuard" folder in "com.keyguard.agent" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Shared/XPCProtocols.swift,
+			);
+			target = 4B88B7F62FC75E4E00C8F15B /* com.keyguard.agent */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+		4B3C53002FC766520095B28F /* Exceptions for "com.keyguard.agent" folder in "Copy Files (2 items)" phase from "KeyGuard" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = 4B88B8112FC7632500C8F15B /* Copy Files (2 items) */;
+			membershipExceptions = (
+				Agent/com.keyboardbio.agent.plist,
+			);
+		};
+/* End PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		4B88B7DF2FC75C9600C8F15B /* KeyGuard */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				4B88B80D2FC75FFA00C8F15B /* Exceptions for "KeyGuard" folder in "com.keyguard.agent" target */,
+			);
 			path = KeyGuard;
+			sourceTree = "<group>";
+		};
+		4B88B7F82FC75E4E00C8F15B /* com.keyguard.agent */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				4B3C53002FC766520095B28F /* Exceptions for "com.keyguard.agent" folder in "Copy Files (2 items)" phase from "KeyGuard" target */,
+			);
+			path = com.keyguard.agent;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -23,17 +98,38 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4B101A262FDC8C0500040DBA /* libEndpointSecurity.tbd in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4B88B7F42FC75E4E00C8F15B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FB064353B4A8B3A259E18DD5 /* libEndpointSecurity.tbd in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		4B101A252FDC8BBF00040DBA /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		4B88B7D42FC75C9600C8F15B = {
 			isa = PBXGroup;
 			children = (
+				4B88B8012FC75EDC00C8F15B /* KeyboardBIO.mlpackage */,
 				4B88B7DF2FC75C9600C8F15B /* KeyGuard */,
+				4B88B7F82FC75E4E00C8F15B /* com.keyguard.agent */,
 				4B88B7DE2FC75C9600C8F15B /* Products */,
+				D2E14290B1A4E49C08A805A6 /* libEndpointSecurity.tbd */,
+				ED3F4FA292156E0B7DCD7E7B /* EndpointSecurity.framework */,
+				4B101A252FDC8BBF00040DBA /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -41,6 +137,7 @@
 			isa = PBXGroup;
 			children = (
 				4B88B7DD2FC75C9600C8F15B /* KeyGuard.app */,
+				4B88B7F72FC75E4E00C8F15B /* com.keyguard.agent */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -55,6 +152,7 @@
 				4B88B7D92FC75C9600C8F15B /* Sources */,
 				4B88B7DA2FC75C9600C8F15B /* Frameworks */,
 				4B88B7DB2FC75C9600C8F15B /* Resources */,
+				4B88B8112FC7632500C8F15B /* Copy Files (2 items) */,
 			);
 			buildRules = (
 			);
@@ -70,6 +168,29 @@
 			productReference = 4B88B7DD2FC75C9600C8F15B /* KeyGuard.app */;
 			productType = "com.apple.product-type.application";
 		};
+		4B88B7F62FC75E4E00C8F15B /* com.keyguard.agent */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4B88B7FB2FC75E4E00C8F15B /* Build configuration list for PBXNativeTarget "com.keyguard.agent" */;
+			buildPhases = (
+				4B88B7F32FC75E4E00C8F15B /* Sources */,
+				4B88B7F42FC75E4E00C8F15B /* Frameworks */,
+				4B88B7F52FC75E4E00C8F15B /* CopyFiles */,
+				756D46CDB9FB823F58983B14 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				4B88B7F82FC75E4E00C8F15B /* com.keyguard.agent */,
+			);
+			name = com.keyguard.agent;
+			packageProductDependencies = (
+			);
+			productName = com.keyguard.agent;
+			productReference = 4B88B7F72FC75E4E00C8F15B /* com.keyguard.agent */;
+			productType = "com.apple.product-type.tool";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -81,6 +202,9 @@
 				LastUpgradeCheck = 2630;
 				TargetAttributes = {
 					4B88B7DC2FC75C9600C8F15B = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					4B88B7F62FC75E4E00C8F15B = {
 						CreatedOnToolsVersion = 26.3;
 					};
 				};
@@ -100,6 +224,7 @@
 			projectRoot = "";
 			targets = (
 				4B88B7DC2FC75C9600C8F15B /* KeyGuard */,
+				4B88B7F62FC75E4E00C8F15B /* com.keyguard.agent */,
 			);
 		};
 /* End PBXProject section */
@@ -116,6 +241,14 @@
 
 /* Begin PBXSourcesBuildPhase section */
 		4B88B7D92FC75C9600C8F15B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4B88B8022FC75EDC00C8F15B /* KeyboardBIO.mlpackage in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4B88B7F32FC75E4E00C8F15B /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -248,12 +381,13 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = KeyGuard.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
-				ENABLE_APP_SANDBOX = YES;
+				DEVELOPMENT_TEAM = UK6P56C9RD;
+				ENABLE_APP_SANDBOX = NO;
 				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -278,12 +412,13 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = KeyGuard.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
-				ENABLE_APP_SANDBOX = YES;
+				DEVELOPMENT_TEAM = UK6P56C9RD;
+				ENABLE_APP_SANDBOX = NO;
 				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -298,6 +433,42 @@
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		4B88B7FC2FC75E4E00C8F15B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Agent.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		4B88B7FD2FC75E4E00C8F15B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Agent.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 			};
@@ -320,6 +491,15 @@
 			buildConfigurations = (
 				4B88B7EB2FC75C9800C8F15B /* Debug */,
 				4B88B7EC2FC75C9800C8F15B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4B88B7FB2FC75E4E00C8F15B /* Build configuration list for PBXNativeTarget "com.keyguard.agent" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4B88B7FC2FC75E4E00C8F15B /* Debug */,
+				4B88B7FD2FC75E4E00C8F15B /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.keyboardbio.agent</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/rishitagnihotri/Library/Developer/Xcode/DerivedData/KeyGuard-gdcadzchyudbbybbubimhlfmcswf/Build/Products/Debug/KeyGuard.app/Contents/Library/LaunchAgents/com.keyguard.agent</string>
+    </array>
+    <key>MachServices</key>
+    <dict>
+        <key>com.keyboardbio.agent.xpc</key>
+        <true/>
+    </dict>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+</dict>
+</plist>

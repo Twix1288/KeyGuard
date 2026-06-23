@@ -1,0 +1,12 @@
+{
+  "MLModelVersionStringKey" : "--",
+  "MLModelDescriptionKey" : "Biometric typing rhythm evaluation model (Laplace Metric)",
+  "MLModelCreatorDefinedKey" : {
+    "com.github.apple.coremltools.conversion_date" : "2026-05-20",
+    "com.github.apple.coremltools.source" : "torch==2.7.1",
+    "com.github.apple.coremltools.version" : "9.0",
+    "com.github.apple.coremltools.source_dialect" : "TorchScript"
+  },
+  "MLModelAuthorKey" : "KeyGuard",
+  "MLModelLicenseKey" : "Proprietary"
+}

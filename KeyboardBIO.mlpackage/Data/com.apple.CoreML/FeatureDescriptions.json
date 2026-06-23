@@ -1,0 +1,24 @@
+{
+  "Inputs" : {
+    "features" : {
+      "MLFeatureShortDescription" : "--"
+    }
+  },
+  "Outputs" : {
+    "ui_score" : {
+      "MLFeatureShortDescription" : "--"
+    },
+    "passed" : {
+      "MLFeatureShortDescription" : "--"
+    },
+    "min_dist" : {
+      "MLFeatureShortDescription" : "--"
+    }
+  },
+  "TrainingInputs" : {
+
+  },
+  "States" : {
+
+  }
+}

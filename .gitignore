@@ -1,0 +1,5 @@
+*.log
+*.txt
+xcuserdata/
+*.xcuserdatad/
+.DS_Store
